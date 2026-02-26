@@ -8,7 +8,7 @@
 
 ## 使用方法
 
-1. 打开你的 Bilibili 个人空间关注页（例如：`https://space.bilibili.com/<你的UID>/fans/follow`）。
+1. 打开你的 Bilibili 个人空间关注页（例如：`https://space.bilibili.com/<你的UID>/relation/follow`）。
 2. 按 `F12` 打开开发者工具，切到 `Console`。
 3. 先编辑脚本里的 `config` 参数：
    - `excludeGroupNames`：不取关的分组名（支持包含匹配）。
